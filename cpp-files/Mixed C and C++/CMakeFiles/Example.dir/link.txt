@@ -1,0 +1,1 @@
+/data/user/0/ru.iiec.cxxdroid/files/bin/clang++  -Wall -std=c++14 -fallow-void-main  -lm -ldl -llog -lz CMakeFiles/Example.dir/src/function.c.o CMakeFiles/Example.dir/src/main.cpp.o  -o Example 

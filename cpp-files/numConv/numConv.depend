@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1617257743 source:c:\users\anyalogbu henry\desktop\numconv\main.cpp
+	<iostream>
+	<sstream>
+	<conio.h>
+	<cmath>
+
+1617492543 source:c:\users\anyalogu henry\desktop\numconv\main.cpp
+	<iostream>
+	<sstream>
+	<cstdlib>
+	<cmath>
+
+1618043048 source:c:\users\anyalogbu chinualum\desktop\numconv\main.cpp
+	<iostream>
+	<sstream>
+	<cstdlib>
+	<cmath>
+

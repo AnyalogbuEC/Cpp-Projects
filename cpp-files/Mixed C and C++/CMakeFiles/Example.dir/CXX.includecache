@@ -1,0 +1,16 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/storage/emulated/0/Files/C++ programs/Mixed C and C++/src/main.cpp
+iostream
+-
+header.h
+/storage/emulated/0/Files/C++ programs/Mixed C and C++/src/header.h
+
+include/header.h
+
